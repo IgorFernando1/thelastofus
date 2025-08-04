@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Last of Us - UNIVERSO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+
+<body>
+    <header>
+        <h1 class="logo">The Last of Us</h1>
+    </header>
+    
+    <section class="hero">
+        <h2>O Mundo Mudou</h2>
+        <p>Vinte anos após um surto fúngico devastar a civilização, Joel, um sobrevivente endurecido, é contratado para contrabandear Ellie, uma garota de 14 anos, para fora de uma zona de quarentena opressiva. O que começa como um pequeno trabalho logo se transforma em uma brutal jornada pelo país.</p>
+        <a href="#videos" class="cta-button">Explore a Jornada</a>
+    </section>
+    
+    <div class="container">
+        <section id="videos">
+            <h2>Trailers e Gameplay Oficiais</h2>
+            <div class="videos-grid">
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/R2Ebc_OFeug" title="The Last of Us Part I | Official Launch Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>The Last of Us Part I | Trailer de Lançamento Oficial</h3>
+                        <p>Experimente a narrativa emocional e os personagens inesquecíveis de The Last of Us, vencedor de mais de 200 prêmios de Jogo do Ano.</p>
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/W2Wnvvj33Wo" title="The Last of Us Part II | Gameplay Reveal" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>The Last of Us Part II | Trailer Oficial #1</h3>
+                        <p>Cinco anos após sua perigosa jornada pelo Estados Unidos pós-pandêmico, Ellie e Joel se estabeleceram em Jackson, Wyoming.</p>
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/uLtkt8BonwM" title="The Last of Us | HBO Max Official Teaser" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>The Last of Us | Teaser Oficial da HBO Max</h3>
+                        <p>Em breve na HBO Max, baseado no aclamado jogo. Estrelando Pedro Pascal e Bella Ramsey.</p>
+                    </div>
+                </div>
+                
+                
+
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/0vB2lHQim3Q" title="The Last Of Us Season 2 Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>The Last of Us Season 2 | Official Trailer</h3>
+                        <p>
+Confira o trailer oficial da segunda temporada de The Last of Us, que destaca a jornada angustiante e emocionante por um mundo devastado</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="media">
+            <h2>Série & Jogo</h2>
+            <div class="media-grid">
+                <div class="media-card">
+                    <h3>A Série</h3>
+                    <p>A adaptação da HBO traz a jornada emocional de Joel e Ellie à vida com cinematografia impressionante e atuações poderosas.</p>
+                    <div class="media-features">
+                        <ul>
+                            <li>Estrelando Pedro Pascal como Joel e Bella Ramsey como Ellie</li>
+                            <li>Desenvolvido por Craig Mazin (Chernobyl) e Neil Druckmann</li>
+                            <li>Expande a história do jogo com novas perspectivas</li>
+                            <li>Aclamada pela crítica por sua adaptação fiel</li>
+                            <li>Apresenta novos designs de infectados e histórias de fundo expandidas</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="media-card">
+                    <h3>O Jogo</h3>
+                    <p>A série de jogos revolucionária que redefiniu a narrativa no mundo dos games com sua profundidade emocional e apresentação cinematográfica.</p>
+                    <div class="media-features">
+                        <ul>
+                            <li>Vencedor de mais de 200 prêmios de Jogo do Ano</li>
+                            <li>Desenvolvido pela Naughty Dog</li>
+                            <li>Parte I: Lançado em 2013 (Remasterizado em 2022)</li>
+                            <li>Parte II: Lançado em 2020 com aclamação da crítica</li>
+                            <li>Apresenta IA revolucionária e mecânicas de gameplay</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p class="copyright">© 2025 The last of Us - Universo. Todos os direitos reservados. Todo o conteúdo e materiais do jogo são marcas registradas e direitos autorais de seus respectivos editores e licenciadores.</p>
+    </footer>
+    
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Add parallax effect to hero section
+        const hero = document.querySelector('.hero');
+        window.addEventListener('scroll', function() {
+            const scrollPosition = window.pageYOffset;
+            hero.style.backgroundPositionY = scrollPosition * 0.7 + 'px';
+        });
+    </script>
+</body>
+</html>
